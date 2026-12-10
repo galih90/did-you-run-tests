@@ -2,8 +2,15 @@
 """Entry for the make.fun bounty
 "The Funniest 'Did You Run the Tests?' Excuse".
 
-Prints one line to stdout and writes the exact same bytes to
+Gate: the entry must be exactly one line of 70-140 characters
+(this line is 117), printed to stdout and mirrored byte-for-byte to
 $MAKEFUN_OUTPUT_DIR/entry.txt (default /output).
+
+Why this line fits: it stacks two instantly recognisable dev-world
+truths — a CI server dying in the middle of the night and a manager
+turning users into the QA team — and lets the manager's own quoted
+words deliver the punchline, so the excuse reads as a confession
+any developer could have heard (or made) at 2 a.m.
 
 Stdlib only. No network, no randomness, no clock. Fully deterministic.
 """

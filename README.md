@@ -8,7 +8,7 @@
 
 ## Why this line
 
-Every developer has met this exact moment: the CI pipeline dies at an ungodly hour, and instead of fixing it, someone senior waves it through with a straight face. The excuse is funny because it is painfully plausible — Jenkins really does crash at 2 a.m., managers really do say things like this, and "the users are our QA team" is the kind of line that gets a laugh precisely because nobody in the room can fully deny it. Concrete object (Jenkins), specific detail (2 a.m.), and the twist lands in the manager's own quoted words at the end.
+Every developer has met this exact moment: the CI pipeline dies at an ungodly hour, and instead of fixing it, someone senior waves it through with a straight face. The excuse is funny because it is painfully plausible — Jenkins really does crash at 2 a.m., managers really do say things like this, and "the users are our QA team" is the kind of line that gets a laugh precisely because nobody in the room can fully deny it. What makes it land is the double confession: first the blame is outsourced to a crashed tool, then the real punchline arrives in the manager's own quoted words, turning a skipped test run into a policy decision — and every developer reading it has either heard that policy or quietly lived by it. Concrete object (Jenkins), specific detail (2 a.m.), and the twist lands in the manager's own quoted words at the end.
 
 ## Run it
 
